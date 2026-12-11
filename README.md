@@ -169,6 +169,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 ### Communication & Writing
 
+- [answer-concisely](https://github.com/c1t1zen1/answer-concisely/tree/main/skills/answer-concisely) - Makes replies shorter and clearer in plain sentences: answers only what was asked, keeps fixes and warnings, and gives full detail on request. Inspired by [caveman](https://github.com/JuliusBrussee/caveman).
 - [article-extractor](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor) - Extract full article text and metadata from web pages.
 - [brainstorming](https://github.com/obra/superpowers/tree/main/skills/brainstorming) - Transform rough ideas into fully-formed designs through structured questioning and alternative exploration.
 - [Content Research Writer](./content-research-writer/) - Assists in writing high-quality content by conducting research, adding citations, improving hooks, and providing section-by-section feedback.
